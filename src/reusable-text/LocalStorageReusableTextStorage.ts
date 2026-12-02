@@ -1,5 +1,5 @@
-import { isReusableText } from './ReusableTextModel';
 import type { ReusableText, ReusableTextCollection } from './ReusableTextModel';
+import { isReusableText } from './ReusableTextModel';
 import type { ReusableTextStorage } from './ReusableTextStorage';
 
 const STORAGE_KEY = 'ci:reusable-texts:v1';
